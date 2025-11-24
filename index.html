@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-direction="human">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The world's most complete and easy-to-use video marketing suite. Create, share, and monetize video with Dailymotion for Business.">
+  <meta property="og:title" content="Dailymotion for Business - Complete Video Marketing Suite">
+  <meta property="og:description" content="Your strategic partner for video success. Powerful platform for advertisers, publishers, and enterprises.">
+  <meta property="og:type" content="website">
+  <title>Dailymotion for Business - Complete Video Marketing Suite</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="design-tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Direction Switcher (For Demo Purposes) -->
+  <div class="direction-switcher" role="navigation" aria-label="Theme Switcher">
+    <button class="direction-btn active" onclick="switchDirection('human')" aria-label="Human-centric theme">A</button>
+    <button class="direction-btn" onclick="switchDirection('tech')" aria-label="Tech AI-driven theme">B</button>
+    <button class="direction-btn" onclick="switchDirection('video')" aria-label="Video-first theme">C</button>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav-container">
+      <a href="/" class="logo" aria-label="Dailymotion for Business Home">
+        <span class="logo-text">DM4BIZ</span>
+      </a>
+      
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      
+      <div class="nav-menu">
+        <div class="nav-links">
+          <a href="#solutions" class="nav-link">Solutions</a>
+          <a href="#platform" class="nav-link">Platform</a>
+          <a href="#resources" class="nav-link">Resources</a>
+          <a href="#about" class="nav-link">About</a>
+        </div>
+        <a href="#demo" class="nav-cta btn-primary">Request Demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="title-line">Your</span>
+            <span class="title-line highlight">video success,</span>
+            <span class="title-line">simplified</span>
+          </h1>
+          <p class="hero-description">
+            We're building the world's most complete and easy-to-use video marketing suite. 
+            Create, share, and monetize video with a strategic partner invested in your growth.
+          </p>
+          <div class="hero-cta">
+            <a href="#demo" class="btn btn-primary btn-large">Request a Demo</a>
+            <a href="#video" class="btn btn-secondary btn-large">Watch Overview</a>
+          </div>
+          <div class="hero-trust-badge">
+            <span>✓ No credit card required</span>
+            <span>•</span>
+            <span>Free 30-day trial</span>
+            <span>•</span>
+            <span>Talk to a real person</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-placeholder" role="img" aria-label="Video marketing platform illustration">
+            <div class="placeholder-content">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                <path d="M45 40L80 60L45 80V40Z" fill="currentColor" opacity="0.6"/>
+              </svg>
+              <p>Hero Visual Placeholder</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition Band -->
+  <section class="value-props-section" id="values">
+    <div class="container">
+      <div class="value-props-grid">
+        <div class="value-prop-card">
+          <div class="value-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M18 20L30 24L18 28V20Z" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="value-title">Video Expert</h3>
+          <p class="value-description">15+ years powering billions of video views across the globe</p>
+        </div>
+        
+        <div class="value-prop-card">
+          <div class="value-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/>
+              <path d="M24 14V24H34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="value-title">Transparent</h3>
+          <p class="value-description">Real data, real audiences, real results you can measure</p>
+        </div>
+        
+        <div class="value-prop-card">
+          <div class="value-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 24L20 30L34 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3 class="value-title">Easy to Use</h3>
+          <p class="value-description">Professional tools that feel intuitive from day one</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience Segmentation -->
+  <section class="audience-section" id="solutions">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Explore solutions built for you</h2>
+        <p class="section-subtitle">Strategic partnerships tailored to your unique video needs</p>
+      </div>
+      
+      <div class="audience-grid">
+        <!-- Advertisers & Brands -->
+        <div class="audience-card">
+          <div class="audience-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="40" height="40" rx="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M25 20H35M20 30H40M25 40H35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="audience-title">Advertisers & Brands</h3>
+          <ul class="audience-benefits">
+            <li>Reach real audiences with precision targeting</li>
+            <li>Transparent metrics and clear ROI data</li>
+            <li>Measurable business impact you can trust</li>
+          </ul>
+          <a href="#advertisers" class="btn btn-tertiary">Explore Advertising →</a>
+        </div>
+        
+        <!-- Publishers & Broadcasters -->
+        <div class="audience-card">
+          <div class="audience-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="15" width="40" height="30" rx="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M22 25L32 30L22 35V25Z" fill="currentColor"/>
+              <path d="M15 45H45" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="audience-title">Publishers & Broadcasters</h3>
+          <ul class="audience-benefits">
+            <li>Turn content into predictable revenue streams</li>
+            <li>Simple integration with powerful features</li>
+            <li>Monetization tools that actually work</li>
+          </ul>
+          <a href="#publishers" class="btn btn-tertiary">Explore Publishing →</a>
+        </div>
+        
+        <!-- Enterprises -->
+        <div class="audience-card">
+          <div class="audience-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="18" height="40" rx="2" stroke="currentColor" stroke-width="2"/>
+              <rect x="32" y="20" width="18" height="30" rx="2" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 20H22M16 30H22M16 40H22M38 30H44M38 40H44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="audience-title">Enterprises</h3>
+          <ul class="audience-benefits">
+            <li>One unified platform for all video needs</li>
+            <li>Scalable tools from marketing to internal comms</li>
+            <li>Enterprise-grade security and support</li>
+          </ul>
+          <a href="#enterprise" class="btn btn-tertiary">Explore Enterprise →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Platform Capabilities -->
+  <section class="platform-section" id="platform">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">One platform, infinite possibilities</h2>
+        <p class="section-subtitle">Everything you need to create, share, and monetize video</p>
+      </div>
+      
+      <div class="capabilities-grid">
+        <div class="capability-card">
+          <div class="capability-icon">🎬</div>
+          <h3 class="capability-title">Create</h3>
+          <p class="capability-description">Professional video creation tools built for speed and quality</p>
+        </div>
+        
+        <div class="capability-card">
+          <div class="capability-icon">🚀</div>
+          <h3 class="capability-title">Share</h3>
+          <p class="capability-description">Seamless distribution across every channel and platform</p>
+        </div>
+        
+        <div class="capability-card">
+          <div class="capability-icon">💰</div>
+          <h3 class="capability-title">Monetize</h3>
+          <p class="capability-description">Revenue optimization through smart advertising technology</p>
+        </div>
+        
+        <div class="capability-card">
+          <div class="capability-icon">📊</div>
+          <h3 class="capability-title">Measure</h3>
+          <p class="capability-description">Real-time analytics with actionable business insights</p>
+        </div>
+        
+        <div class="capability-card">
+          <div class="capability-icon">📈</div>
+          <h3 class="capability-title">Scale</h3>
+          <p class="capability-description">Enterprise-ready infrastructure that grows with you</p>
+        </div>
+        
+        <div class="capability-card">
+          <div class="capability-icon">🔗</div>
+          <h3 class="capability-title">Integrate</h3>
+          <p class="capability-description">Connect seamlessly with your existing tech stack</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust & Validation -->
+  <section class="trust-section" id="trust">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Trusted by industry leaders</h2>
+        <p class="section-subtitle">Join hundreds of companies growing with video</p>
+      </div>
+      
+      <!-- Client Logos -->
+      <div class="logo-grid">
+        <div class="client-logo">Logo 1</div>
+        <div class="client-logo">Logo 2</div>
+        <div class="client-logo">Logo 3</div>
+        <div class="client-logo">Logo 4</div>
+        <div class="client-logo">Logo 5</div>
+        <div class="client-logo">Logo 6</div>
+      </div>
+      
+      <!-- Statistics -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" data-target="3500000000">3.5B+</div>
+          <div class="stat-label">Monthly video views</div>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-number" data-target="500000000">500M+</div>
+          <div class="stat-label">Unique viewers reached</div>
+        </div>
+        
+        <div class="stat-card">
+          <div class="stat-number" data-target="98">98%</div>
+          <div class="stat-label">Client satisfaction rate</div>
+        </div>
+      </div>
+      
+      <!-- Testimonial -->
+      <div class="testimonial-card">
+        <blockquote class="testimonial-quote">
+          "Dailymotion for Business transformed how we approach video marketing. 
+          The transparency and measurable results have been game-changing for our ROI."
+        </blockquote>
+        <div class="testimonial-author">
+          <div class="author-info">
+            <div class="author-name">Sarah Johnson</div>
+            <div class="author-title">VP of Marketing, TechCorp</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Differentiation -->
+  <section class="differentiation-section" id="difference">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Built different. Built better.</h2>
+        <p class="section-subtitle">What makes us your strategic partner for video success</p>
+      </div>
+      
+      <div class="differentiation-grid">
+        <div class="diff-card">
+          <div class="diff-icon">🛡️</div>
+          <h3 class="diff-title">Sovereign Tech</h3>
+          <p class="diff-description">Complete control over your video infrastructure and data with European sovereignty</p>
+        </div>
+        
+        <div class="diff-card">
+          <div class="diff-icon">🎯</div>
+          <h3 class="diff-title">Real Audience Signals</h3>
+          <p class="diff-description">Genuine engagement metrics, not vanity numbers. Track real viewer behavior</p>
+        </div>
+        
+        <div class="diff-card">
+          <div class="diff-icon">📈</div>
+          <h3 class="diff-title">Measurable Outcomes</h3>
+          <p class="diff-description">Clear data on real business impact with transparent ROI tracking</p>
+        </div>
+        
+        <div class="diff-card">
+          <div class="diff-icon">🧠</div>
+          <h3 class="diff-title">Behavior Analysis</h3>
+          <p class="diff-description">Deep consumer insights powered by advanced analytics and AI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="demo">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Start your video success story</h2>
+        <p class="cta-description">
+          Join hundreds of brands, publishers, and enterprises growing with Dailymotion for Business
+        </p>
+        
+        <form class="demo-form" id="demoForm" aria-label="Request demo form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email" class="sr-only">Email address</label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="Email address" 
+                required 
+                aria-required="true"
+                class="form-input"
+              >
+            </div>
+            
+            <div class="form-group">
+              <label for="company" class="sr-only">Company name</label>
+              <input 
+                type="text" 
+                id="company" 
+                name="company" 
+                placeholder="Company name" 
+                required 
+                aria-required="true"
+                class="form-input"
+              >
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" class="sr-only">Full name</label>
+              <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                placeholder="Full name" 
+                required 
+                aria-required="true"
+                class="form-input"
+              >
+            </div>
+            
+            <div class="form-group">
+              <label for="phone" class="sr-only">Phone number</label>
+              <input 
+                type="tel" 
+                id="phone" 
+                name="phone" 
+                placeholder="Phone number (optional)" 
+                class="form-input"
+              >
+            </div>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-large btn-full">Request a Demo</button>
+        </form>
+        
+        <div class="cta-alternative">
+          Or <a href="#contact" class="cta-link">talk to an expert</a> • <a href="#pricing" class="cta-link">View pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 class="footer-heading">Solutions</h4>
+          <ul class="footer-links">
+            <li><a href="#advertisers">Advertisers & Brands</a></li>
+            <li><a href="#publishers">Publishers & Broadcasters</a></li>
+            <li><a href="#enterprise">Enterprises</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#integrations">Integrations</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#case-studies">Case Studies</a></li>
+            <li><a href="#docs">Documentation</a></li>
+            <li><a href="#support">Support</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#careers">Careers</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#press">Press</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div class="footer-brand">
+          <span class="logo-text">DM4BIZ</span>
+          <p class="footer-tagline">Your strategic partner for video success</p>
+        </div>
+        
+        <div class="footer-legal">
+          <a href="#privacy">Privacy</a>
+          <span>•</span>
+          <a href="#terms">Terms</a>
+          <span>•</span>
+          <a href="#cookies">Cookies</a>
+        </div>
+        
+        <div class="footer-social">
+          <a href="#linkedin" aria-label="LinkedIn"><span>in</span></a>
+          <a href="#twitter" aria-label="Twitter"><span>𝕏</span></a>
+          <a href="#facebook" aria-label="Facebook"><span>f</span></a>
+        </div>
+      </div>
+      
+      <div class="footer-copyright">
+        <p>&copy; 2025 Dailymotion for Business. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

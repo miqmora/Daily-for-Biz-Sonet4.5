@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM4BIZ Homepage - Wireframes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #f5f5f5;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    
+    .wireframe-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    .wireframe-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    
+    .wireframe-description {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 30px;
+    }
+    
+    /* Wireframe Elements */
+    .wf-section {
+      border: 2px solid #999;
+      padding: 20px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    
+    .wf-label {
+      position: absolute;
+      top: -12px;
+      left: 10px;
+      background: white;
+      padding: 0 10px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #666;
+      text-transform: uppercase;
+    }
+    
+    .wf-box {
+      background: #e0e0e0;
+      padding: 20px;
+      margin: 10px 0;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    
+    .wf-box.tall {
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .wf-box.medium {
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .wf-text {
+      background: #f5f5f5;
+      padding: 10px;
+      margin: 5px 0;
+      font-size: 12px;
+    }
+    
+    .wf-text.heading {
+      font-weight: bold;
+      font-size: 16px;
+      background: #d0d0d0;
+    }
+    
+    .wf-button {
+      background: #333;
+      color: white;
+      padding: 12px 24px;
+      display: inline-block;
+      margin: 5px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    
+    .wf-button.secondary {
+      background: white;
+      color: #333;
+      border: 2px solid #333;
+    }
+    
+    .wf-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin: 20px 0;
+    }
+    
+    .wf-grid.two-col {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .wf-grid.four-col {
+      grid-template-columns: repeat(4, 1fr);
+    }
+    
+    .wf-card {
+      border: 2px solid #ccc;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .wf-icon {
+      width: 60px;
+      height: 60px;
+      background: #ccc;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+    }
+    
+    @media (max-width: 768px) {
+      .wf-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">1. Navigation Header</h1>
+    <p class="wireframe-description">Sticky header with logo, navigation menu, and CTA button</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Navigation</div>
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div class="wf-box" style="width: 150px; height: 40px; margin: 0;">LOGO</div>
+        <div style="display: flex; gap: 20px; font-size: 14px; color: #666;">
+          <span>Solutions</span>
+          <span>Platform</span>
+          <span>Resources</span>
+          <span>About</span>
+        </div>
+        <div class="wf-button" style="margin: 0;">Request Demo</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">2. Hero Section</h1>
+    <p class="wireframe-description">Above-the-fold hero with headline, subheadline, CTAs, and visual element</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Hero Section</div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;">
+        <div>
+          <div class="wf-text heading">MAIN HEADLINE</div>
+          <div class="wf-text heading" style="opacity: 0.6;">The world's most complete</div>
+          <div class="wf-text heading" style="opacity: 0.6;">video marketing suite</div>
+          <div class="wf-text" style="margin: 20px 0;">Supporting subheadline explaining value proposition and key benefits for the target audience</div>
+          <div style="margin-top: 20px;">
+            <div class="wf-button">Request a Demo</div>
+            <div class="wf-button secondary">Watch Overview</div>
+          </div>
+          <div class="wf-text" style="font-size: 11px; margin-top: 10px;">No credit card required • Free 30-day trial</div>
+        </div>
+        <div class="wf-box tall">
+          HERO VISUAL
+          <br><br>
+          Direction A: Photography<br>
+          Direction B: Data Viz<br>
+          Direction C: Video Loop
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VALUE PROPOSITION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">3. Value Proposition Band</h1>
+    <p class="wireframe-description">Three key pillars of the brand promise</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Value Proposition</div>
+      <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Video Expert</div>
+          <div class="wf-text">15+ years powering billions of video views</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Transparent</div>
+          <div class="wf-text">Real data, real audiences, real results</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Easy to Use</div>
+          <div class="wf-text">Professional tools that feel intuitive</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUDIENCE SEGMENTATION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">4. Audience Segmentation</h1>
+    <p class="wireframe-description">Clear pathways for each target audience</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Audience Segments</div>
+      <div class="wf-text heading" style="text-align: center; font-size: 24px; margin-bottom: 30px;">Explore solutions built for you</div>
+      
+      <div class="wf-grid">
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Advertisers & Brands</div>
+          <div class="wf-text">• Reach real audiences</div>
+          <div class="wf-text">• Transparent metrics</div>
+          <div class="wf-text">• Measurable impact</div>
+          <div class="wf-button" style="margin-top: 15px; font-size: 12px; padding: 8px 16px;">Explore Advertising</div>
+        </div>
+        
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Publishers & Broadcasters</div>
+          <div class="wf-text">• Predictable revenue</div>
+          <div class="wf-text">• Simple integration</div>
+          <div class="wf-text">• Content monetization</div>
+          <div class="wf-button" style="margin-top: 15px; font-size: 12px; padding: 8px 16px;">Explore Publishing</div>
+        </div>
+        
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Enterprises</div>
+          <div class="wf-text">• Unified platform</div>
+          <div class="wf-text">• Scalable tools</div>
+          <div class="wf-text">• All video needs</div>
+          <div class="wf-button" style="margin-top: 15px; font-size: 12px; padding: 8px 16px;">Explore Enterprise</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PLATFORM CAPABILITIES WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">5. Platform Capabilities Showcase</h1>
+    <p class="wireframe-description">Key features and platform capabilities</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Platform Features</div>
+      <div class="wf-text heading" style="text-align: center; font-size: 24px; margin-bottom: 10px;">One platform, infinite possibilities</div>
+      <div class="wf-text" style="text-align: center; margin-bottom: 30px;">Everything you need to create, share, and monetize video</div>
+      
+      <div class="wf-grid two-col" style="grid-template-columns: repeat(3, 1fr);">
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Create</div>
+          <div class="wf-text">Professional video tools</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Share</div>
+          <div class="wf-text">Seamless distribution</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Monetize</div>
+          <div class="wf-text">Revenue optimization</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Measure</div>
+          <div class="wf-text">Real-time analytics</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Scale</div>
+          <div class="wf-text">Enterprise-ready</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Integrate</div>
+          <div class="wf-text">Connect your stack</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST & VALIDATION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">6. Trust & Validation</h1>
+    <p class="wireframe-description">Social proof, statistics, and client logos</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Trust Section</div>
+      <div class="wf-text heading" style="text-align: center; font-size: 24px; margin-bottom: 30px;">Trusted by industry leaders</div>
+      
+      <!-- Client Logos -->
+      <div class="wf-grid four-col" style="margin-bottom: 40px;">
+        <div class="wf-box" style="height: 60px;">Logo 1</div>
+        <div class="wf-box" style="height: 60px;">Logo 2</div>
+        <div class="wf-box" style="height: 60px;">Logo 3</div>
+        <div class="wf-box" style="height: 60px;">Logo 4</div>
+        <div class="wf-box" style="height: 60px;">Logo 5</div>
+        <div class="wf-box" style="height: 60px;">Logo 6</div>
+        <div class="wf-box" style="height: 60px;">Logo 7</div>
+        <div class="wf-box" style="height: 60px;">Logo 8</div>
+      </div>
+      
+      <!-- Statistics -->
+      <div class="wf-grid">
+        <div style="text-align: center;">
+          <div class="wf-text heading" style="font-size: 36px; background: transparent;">3.5B+</div>
+          <div class="wf-text">Monthly video views</div>
+        </div>
+        <div style="text-align: center;">
+          <div class="wf-text heading" style="font-size: 36px; background: transparent;">500M+</div>
+          <div class="wf-text">Unique viewers</div>
+        </div>
+        <div style="text-align: center;">
+          <div class="wf-text heading" style="font-size: 36px; background: transparent;">98%</div>
+          <div class="wf-text">Client satisfaction</div>
+        </div>
+      </div>
+      
+      <!-- Testimonial -->
+      <div class="wf-card" style="margin-top: 40px;">
+        <div class="wf-text" style="font-size: 16px; font-style: italic;">"Testimonial quote highlighting client success and measurable business outcomes achieved with the platform"</div>
+        <div class="wf-text heading" style="background: transparent; margin-top: 15px;">Client Name, Title</div>
+        <div class="wf-text">Company Name</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIFFERENTIATION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">7. How We're Different</h1>
+    <p class="wireframe-description">Competitive differentiation and unique value</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Differentiation</div>
+      <div class="wf-text heading" style="text-align: center; font-size: 24px; margin-bottom: 10px;">Built different. Built better.</div>
+      <div class="wf-text" style="text-align: center; margin-bottom: 30px;">What makes us the strategic partner for video success</div>
+      
+      <div class="wf-grid two-col">
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Sovereign Tech</div>
+          <div class="wf-text">Complete control over your video infrastructure</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Real Audience Signals</div>
+          <div class="wf-text">Genuine engagement, not vanity metrics</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Measurable Outcomes</div>
+          <div class="wf-text">Clear data on real business impact</div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-icon"></div>
+          <div class="wf-text heading" style="background: transparent;">Behavior Analysis</div>
+          <div class="wf-text">Deep consumer insights that drive results</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA SECTION WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">8. Call-to-Action Section</h1>
+    <p class="wireframe-description">Final conversion-focused section</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">CTA Section</div>
+      <div style="text-align: center; padding: 40px 20px;">
+        <div class="wf-text heading" style="font-size: 32px; margin-bottom: 20px;">Start your video success story</div>
+        <div class="wf-text" style="font-size: 16px; margin-bottom: 30px;">Join hundreds of brands, publishers, and enterprises growing with Dailymotion for Business</div>
+        
+        <div style="max-width: 600px; margin: 0 auto;">
+          <div class="wf-box" style="height: 48px; margin: 10px 0;">Email Input Field</div>
+          <div class="wf-box" style="height: 48px; margin: 10px 0;">Company Input Field</div>
+          <div class="wf-grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+            <div class="wf-box" style="height: 48px;">Name Field</div>
+            <div class="wf-box" style="height: 48px;">Phone Field</div>
+          </div>
+          <div class="wf-button" style="width: 100%; margin-top: 20px;">Request a Demo</div>
+        </div>
+        
+        <div class="wf-text" style="margin-top: 20px;">Or <a href="#" style="text-decoration: underline;">talk to an expert</a> • <a href="#" style="text-decoration: underline;">View pricing</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER WIREFRAME -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">9. Footer</h1>
+    <p class="wireframe-description">Comprehensive site navigation and information</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Footer</div>
+      <div class="wf-grid four-col">
+        <div>
+          <div class="wf-text heading" style="background: transparent;">Solutions</div>
+          <div class="wf-text">Advertisers & Brands</div>
+          <div class="wf-text">Publishers</div>
+          <div class="wf-text">Enterprises</div>
+        </div>
+        <div>
+          <div class="wf-text heading" style="background: transparent;">Platform</div>
+          <div class="wf-text">Features</div>
+          <div class="wf-text">Technology</div>
+          <div class="wf-text">Integrations</div>
+          <div class="wf-text">Pricing</div>
+        </div>
+        <div>
+          <div class="wf-text heading" style="background: transparent;">Resources</div>
+          <div class="wf-text">Blog</div>
+          <div class="wf-text">Case Studies</div>
+          <div class="wf-text">Documentation</div>
+          <div class="wf-text">Support</div>
+        </div>
+        <div>
+          <div class="wf-text heading" style="background: transparent;">Company</div>
+          <div class="wf-text">About Us</div>
+          <div class="wf-text">Careers</div>
+          <div class="wf-text">Contact</div>
+          <div class="wf-text">Press</div>
+        </div>
+      </div>
+      
+      <div style="margin-top: 40px; padding-top: 20px; border-top: 2px solid #ccc;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <div class="wf-box" style="width: 150px; height: 40px; margin: 0;">LOGO</div>
+          <div style="display: flex; gap: 15px; font-size: 12px;">
+            <span>Privacy</span>
+            <span>Terms</span>
+            <span>Cookies</span>
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <div class="wf-box" style="width: 32px; height: 32px; margin: 0;">Li</div>
+            <div class="wf-box" style="width: 32px; height: 32px; margin: 0;">Tw</div>
+            <div class="wf-box" style="width: 32px; height: 32px; margin: 0;">Fb</div>
+          </div>
+        </div>
+        <div class="wf-text" style="text-align: center; margin-top: 20px; font-size: 11px;">© 2025 Dailymotion for Business. All rights reserved.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE CONSIDERATIONS -->
+  <div class="wireframe-container">
+    <h1 class="wireframe-title">10. Mobile Layout Notes</h1>
+    <p class="wireframe-description">Key considerations for mobile responsive design</p>
+    
+    <div class="wf-section">
+      <div class="wf-label">Mobile Adaptations</div>
+      <ul style="list-style: none; padding: 20px;">
+        <li style="margin: 15px 0;">✓ <strong>Navigation:</strong> Hamburger menu for mobile, full menu for desktop</li>
+        <li style="margin: 15px 0;">✓ <strong>Hero:</strong> Stack content vertically, hero visual below text on mobile</li>
+        <li style="margin: 15px 0;">✓ <strong>Grids:</strong> 3-column grids become single column on mobile</li>
+        <li style="margin: 15px 0;">✓ <strong>Typography:</strong> Reduce heading sizes by 30-40% on mobile</li>
+        <li style="margin: 15px 0;">✓ <strong>Spacing:</strong> Reduce section padding on mobile devices</li>
+        <li style="margin: 15px 0;">✓ <strong>Touch Targets:</strong> Minimum 44px height for all interactive elements</li>
+        <li style="margin: 15px 0;">✓ <strong>Forms:</strong> Full-width inputs with larger touch-friendly controls</li>
+        <li style="margin: 15px 0;">✓ <strong>Images:</strong> Responsive images with appropriate srcset for performance</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
+

@@ -1,0 +1,348 @@
+/**
+ * Dailymotion for Business - Design Tokens
+ * Framework-agnostic CSS Custom Properties for all three creative directions
+ */
+
+/* ===================================
+   DIRECTION A: HUMAN-CENTRIC
+   =================================== */
+
+:root[data-direction="human"] {
+  /* Color Palette - Human-Centric */
+  --color-primary: #1a2332;           /* Deep Navy */
+  --color-primary-light: #2a3d52;
+  --color-primary-dark: #0d1419;
+  
+  --color-secondary: #e17055;         /* Warm Coral */
+  --color-secondary-light: #f39c7f;
+  --color-secondary-dark: #c85839;
+  
+  --color-accent: #d4a574;            /* Soft Gold */
+  --color-accent-light: #e8c9a3;
+  --color-accent-dark: #b88952;
+  
+  --color-neutral-100: #fafaf9;       /* Off-white */
+  --color-neutral-200: #f5f4f1;
+  --color-neutral-300: #e8e6e1;
+  --color-neutral-400: #c9c5bc;
+  --color-neutral-500: #92908a;
+  --color-neutral-600: #6b6962;
+  --color-neutral-700: #4a4841;
+  --color-neutral-800: #2e2d29;
+  --color-neutral-900: #1a1917;
+  
+  --color-success: #52c593;
+  --color-warning: #f9a825;
+  --color-error: #e74c3c;
+  --color-info: #3498db;
+  
+  /* Typography - Human-Centric */
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-secondary: 'Inter', sans-serif;
+  
+  /* Mood & Effect */
+  --border-radius-base: 12px;
+  --border-radius-sm: 8px;
+  --border-radius-lg: 20px;
+  --shadow-soft: 0 8px 32px rgba(26, 35, 50, 0.08);
+  --shadow-medium: 0 12px 48px rgba(26, 35, 50, 0.12);
+}
+
+/* ===================================
+   DIRECTION B: TECH/AI-DRIVEN
+   =================================== */
+
+:root[data-direction="tech"] {
+  /* Color Palette - Tech/AI-Driven */
+  --color-primary: #5b21b6;           /* Deep Purple */
+  --color-primary-light: #7c3aed;
+  --color-primary-dark: #4c1d95;
+  
+  --color-secondary: #06b6d4;         /* Bright Cyan */
+  --color-secondary-light: #22d3ee;
+  --color-secondary-dark: #0891b2;
+  
+  --color-accent: #10b981;            /* Neon Green */
+  --color-accent-light: #34d399;
+  --color-accent-dark: #059669;
+  
+  --color-neutral-100: #ffffff;       /* Pure White */
+  --color-neutral-200: #f8fafc;
+  --color-neutral-300: #e2e8f0;
+  --color-neutral-400: #cbd5e1;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+  
+  /* Typography - Tech/AI-Driven */
+  --font-family-primary: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-secondary: 'IBM Plex Mono', 'Courier New', monospace;
+  
+  /* Mood & Effect */
+  --border-radius-base: 4px;
+  --border-radius-sm: 2px;
+  --border-radius-lg: 8px;
+  --shadow-soft: 0 4px 24px rgba(91, 33, 182, 0.12);
+  --shadow-medium: 0 8px 40px rgba(91, 33, 182, 0.20);
+}
+
+/* ===================================
+   DIRECTION C: VIDEO-FIRST
+   =================================== */
+
+:root[data-direction="video"] {
+  /* Color Palette - Video-First */
+  --color-primary: #0a0a0a;           /* Deep Black */
+  --color-primary-light: #1a1a1a;
+  --color-primary-dark: #000000;
+  
+  --color-secondary: #ff3b30;         /* Vibrant Red */
+  --color-secondary-light: #ff6259;
+  --color-secondary-dark: #d62518;
+  
+  --color-accent: #ffd60a;            /* Bright Yellow */
+  --color-accent-light: #ffe34a;
+  --color-accent-dark: #d4af00;
+  
+  --color-neutral-100: #ffffff;       /* Pure White */
+  --color-neutral-200: #f5f5f7;
+  --color-neutral-300: #d1d1d6;
+  --color-neutral-400: #a1a1a6;
+  --color-neutral-500: #6e6e73;
+  --color-neutral-600: #48484a;
+  --color-neutral-700: #3a3a3c;
+  --color-neutral-800: #2c2c2e;
+  --color-neutral-900: #1c1c1e;
+  
+  --color-success: #30d158;
+  --color-warning: #ff9500;
+  --color-error: #ff3b30;
+  --color-info: #0a84ff;
+  
+  /* Typography - Video-First */
+  --font-family-primary: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-secondary: 'DM Sans', sans-serif;
+  
+  /* Mood & Effect */
+  --border-radius-base: 0px;
+  --border-radius-sm: 0px;
+  --border-radius-lg: 0px;
+  --shadow-soft: 0 12px 48px rgba(0, 0, 0, 0.25);
+  --shadow-medium: 0 20px 64px rgba(0, 0, 0, 0.40);
+}
+
+/* ===================================
+   SHARED DESIGN TOKENS
+   (Applied to all directions)
+   =================================== */
+
+:root {
+  /* Typography Scale */
+  --font-size-display-mobile: 48px;
+  --font-size-display-tablet: 64px;
+  --font-size-display-desktop: 96px;
+  
+  --font-size-h1-mobile: 36px;
+  --font-size-h1-tablet: 48px;
+  --font-size-h1-desktop: 64px;
+  
+  --font-size-h2-mobile: 28px;
+  --font-size-h2-tablet: 36px;
+  --font-size-h2-desktop: 48px;
+  
+  --font-size-h3-mobile: 24px;
+  --font-size-h3-tablet: 28px;
+  --font-size-h3-desktop: 36px;
+  
+  --font-size-body-large: 20px;
+  --font-size-body: 16px;
+  --font-size-body-small: 14px;
+  --font-size-caption: 12px;
+  
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.02em;
+  
+  /* Spacing Scale (8px base grid) */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+  
+  /* Layout Grid - Desktop (1440px) */
+  --grid-columns-desktop: 12;
+  --grid-gutter-desktop: 32px;
+  --grid-margin-desktop: 80px;
+  --container-max-width: 1440px;
+  
+  /* Layout Grid - Tablet (768px-1024px) */
+  --grid-columns-tablet: 8;
+  --grid-gutter-tablet: 24px;
+  --grid-margin-tablet: 48px;
+  
+  /* Layout Grid - Mobile (375px-767px) */
+  --grid-columns-mobile: 4;
+  --grid-gutter-mobile: 16px;
+  --grid-margin-mobile: 24px;
+  
+  /* Breakpoints */
+  --breakpoint-mobile: 375px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1025px;
+  --breakpoint-wide: 1441px;
+  
+  /* Z-Index Scale */
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1100;
+  --z-index-fixed: 1200;
+  --z-index-modal-backdrop: 1300;
+  --z-index-modal: 1400;
+  --z-index-popover: 1500;
+  --z-index-tooltip: 1600;
+  
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Animation Durations */
+  --duration-instant: 100ms;
+  --duration-fast: 200ms;
+  --duration-base: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 800ms;
+  
+  /* Border Widths */
+  --border-width-thin: 1px;
+  --border-width-base: 2px;
+  --border-width-thick: 4px;
+  
+  /* Opacity Levels */
+  --opacity-disabled: 0.4;
+  --opacity-hover: 0.8;
+  --opacity-overlay: 0.6;
+  
+  /* Focus Ring */
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+  --focus-ring-color: currentColor;
+}
+
+/* ===================================
+   COMPONENT-SPECIFIC TOKENS
+   =================================== */
+
+:root {
+  /* Buttons */
+  --button-padding-sm: var(--space-xs) var(--space-md);
+  --button-padding-md: var(--space-sm) var(--space-lg);
+  --button-padding-lg: var(--space-md) var(--space-xl);
+  --button-height-sm: 32px;
+  --button-height-md: 44px;
+  --button-height-lg: 56px;
+  
+  /* Input Fields */
+  --input-padding: var(--space-sm) var(--space-md);
+  --input-height: 48px;
+  --input-border-width: var(--border-width-thin);
+  
+  /* Cards */
+  --card-padding-sm: var(--space-md);
+  --card-padding-md: var(--space-lg);
+  --card-padding-lg: var(--space-2xl);
+  
+  /* Navigation */
+  --nav-height-mobile: 64px;
+  --nav-height-desktop: 80px;
+  
+  /* Hero Section */
+  --hero-min-height-mobile: 600px;
+  --hero-min-height-desktop: 90vh;
+  
+  /* Section Spacing */
+  --section-padding-mobile: var(--space-3xl) 0;
+  --section-padding-tablet: var(--space-4xl) 0;
+  --section-padding-desktop: 160px 0;
+}
+
+/* ===================================
+   UTILITY CLASSES
+   =================================== */
+
+.container {
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--grid-margin-mobile);
+  padding-right: var(--grid-margin-mobile);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--grid-margin-tablet);
+    padding-right: var(--grid-margin-tablet);
+  }
+}
+
+@media (min-width: 1025px) {
+  .container {
+    padding-left: var(--grid-margin-desktop);
+    padding-right: var(--grid-margin-desktop);
+  }
+}
+
+/* Aspect Ratios */
+.aspect-16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect-4-3 {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect-1-1 {
+  aspect-ratio: 1 / 1;
+}
+
+/* Accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.focus-visible:focus {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+

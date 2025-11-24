@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DM4BIZ - Hero Section Mockups (3 Directions)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #000;
+      color: #fff;
+    }
+    
+    .direction-selector {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 10000;
+      display: flex;
+      gap: 10px;
+      background: rgba(0, 0, 0, 0.9);
+      padding: 15px;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+    }
+    
+    .direction-btn {
+      padding: 10px 20px;
+      border: 2px solid #fff;
+      background: transparent;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+    
+    .direction-btn:hover {
+      background: #fff;
+      color: #000;
+    }
+    
+    .direction-btn.active {
+      background: #fff;
+      color: #000;
+    }
+    
+    .hero-container {
+      display: none;
+      min-height: 100vh;
+    }
+    
+    .hero-container.active {
+      display: block;
+    }
+    
+    /* ==========================================
+       DIRECTION A: HUMAN-CENTRIC
+       ========================================== */
+    
+    .hero-human {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #fafaf9 0%, #f5f4f1 100%);
+      color: #1a2332;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+    
+    .hero-human .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 24px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(250, 250, 249, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(26, 35, 50, 0.08);
+    }
+    
+    .hero-human .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #1a2332;
+      letter-spacing: -0.02em;
+    }
+    
+    .hero-human .nav-links {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .hero-human .nav-link {
+      color: #1a2332;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 15px;
+      transition: color 0.3s ease;
+    }
+    
+    .hero-human .nav-link:hover {
+      color: #e17055;
+    }
+    
+    .hero-human .nav-cta {
+      padding: 12px 28px;
+      background: #1a2332;
+      color: #fff;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 16px rgba(26, 35, 50, 0.15);
+    }
+    
+    .hero-human .nav-cta:hover {
+      background: #2a3d52;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(26, 35, 50, 0.25);
+    }
+    
+    .hero-human .content {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 140px 80px 80px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    
+    .hero-human .text-content h1 {
+      font-size: 72px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+      color: #1a2332;
+    }
+    
+    .hero-human .text-content .highlight {
+      color: #e17055;
+    }
+    
+    .hero-human .text-content p {
+      font-size: 20px;
+      line-height: 1.6;
+      color: #4a4841;
+      margin-bottom: 40px;
+      max-width: 560px;
+    }
+    
+    .hero-human .cta-buttons {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .hero-human .btn-primary {
+      padding: 18px 36px;
+      background: #1a2332;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 24px rgba(26, 35, 50, 0.2);
+    }
+    
+    .hero-human .btn-primary:hover {
+      background: #2a3d52;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(26, 35, 50, 0.3);
+    }
+    
+    .hero-human .btn-secondary {
+      padding: 18px 36px;
+      background: transparent;
+      color: #1a2332;
+      border: 2px solid #1a2332;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    
+    .hero-human .btn-secondary:hover {
+      background: #1a2332;
+      color: #fff;
+    }
+    
+    .hero-human .trust-badge {
+      margin-top: 32px;
+      font-size: 14px;
+      color: #6b6962;
+    }
+    
+    .hero-human .visual {
+      position: relative;
+      height: 600px;
+      border-radius: 20px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #e17055 0%, #d4a574 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 20px 64px rgba(26, 35, 50, 0.15);
+    }
+    
+    .hero-human .visual-placeholder {
+      text-align: center;
+      color: #fff;
+    }
+    
+    .hero-human .visual-placeholder h3 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      opacity: 0.9;
+    }
+    
+    .hero-human .visual-placeholder p {
+      font-size: 16px;
+      opacity: 0.8;
+      color: #fff;
+    }
+    
+    /* ==========================================
+       DIRECTION B: TECH/AI-DRIVEN
+       ========================================== */
+    
+    .hero-tech {
+      font-family: 'Space Grotesk', sans-serif;
+      background: #0f172a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .hero-tech::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 30%, rgba(91, 33, 182, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(6, 182, 212, 0.1) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    
+    .hero-tech .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 24px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(15, 23, 42, 0.8);
+      backdrop-filter: blur(20px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(91, 33, 182, 0.2);
+    }
+    
+    .hero-tech .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.01em;
+      text-transform: uppercase;
+    }
+    
+    .hero-tech .logo span {
+      color: #06b6d4;
+    }
+    
+    .hero-tech .nav-links {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .hero-tech .nav-link {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      transition: color 0.3s ease;
+      font-family: 'IBM Plex Mono', monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .hero-tech .nav-link:hover {
+      color: #06b6d4;
+    }
+    
+    .hero-tech .nav-cta {
+      padding: 12px 28px;
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 100%);
+      color: #fff;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 24px rgba(91, 33, 182, 0.4);
+    }
+    
+    .hero-tech .nav-cta:hover {
+      box-shadow: 0 8px 32px rgba(91, 33, 182, 0.6);
+      transform: translateY(-2px);
+    }
+    
+    .hero-tech .content {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 140px 80px 80px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .hero-tech .text-content h1 {
+      font-size: 72px;
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, #fff 0%, #06b6d4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .hero-tech .text-content .subtitle {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 14px;
+      color: #06b6d4;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+    
+    .hero-tech .text-content p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #cbd5e1;
+      margin-bottom: 40px;
+      max-width: 540px;
+    }
+    
+    .hero-tech .cta-buttons {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .hero-tech .btn-primary {
+      padding: 18px 36px;
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 100%);
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 32px rgba(91, 33, 182, 0.4);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .hero-tech .btn-primary:hover {
+      box-shadow: 0 12px 48px rgba(91, 33, 182, 0.6);
+      transform: translateY(-2px);
+    }
+    
+    .hero-tech .btn-secondary {
+      padding: 18px 36px;
+      background: transparent;
+      color: #06b6d4;
+      border: 2px solid #06b6d4;
+      border-radius: 4px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .hero-tech .btn-secondary:hover {
+      background: #06b6d4;
+      color: #0f172a;
+    }
+    
+    .hero-tech .trust-badge {
+      margin-top: 32px;
+      font-size: 13px;
+      color: #64748b;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    
+    .hero-tech .visual {
+      position: relative;
+      height: 600px;
+      border-radius: 4px;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(91, 33, 182, 0.2) 0%, rgba(6, 182, 212, 0.2) 100%);
+      border: 1px solid rgba(91, 33, 182, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .hero-tech .grid-pattern {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: 
+        linear-gradient(rgba(91, 33, 182, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(91, 33, 182, 0.1) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    
+    .hero-tech .visual-placeholder {
+      text-align: center;
+      color: #fff;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .hero-tech .visual-placeholder h3 {
+      font-size: 24px;
+      margin-bottom: 16px;
+      font-family: 'IBM Plex Mono', monospace;
+      color: #06b6d4;
+    }
+    
+    .hero-tech .visual-placeholder p {
+      font-size: 14px;
+      opacity: 0.8;
+      color: #cbd5e1;
+    }
+    
+    /* ==========================================
+       DIRECTION C: VIDEO-FIRST
+       ========================================== */
+    
+    .hero-video {
+      font-family: 'Montserrat', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .hero-video .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 24px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+      z-index: 1000;
+    }
+    
+    .hero-video .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.02em;
+    }
+    
+    .hero-video .logo span {
+      color: #ff3b30;
+    }
+    
+    .hero-video .nav-links {
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .hero-video .nav-link {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: color 0.3s ease;
+    }
+    
+    .hero-video .nav-link:hover {
+      color: #ff3b30;
+    }
+    
+    .hero-video .nav-cta {
+      padding: 14px 32px;
+      background: #ff3b30;
+      color: #fff;
+      border-radius: 0;
+      text-decoration: none;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 32px rgba(255, 59, 48, 0.4);
+    }
+    
+    .hero-video .nav-cta:hover {
+      background: #d62518;
+      box-shadow: 0 12px 48px rgba(255, 59, 48, 0.6);
+    }
+    
+    .hero-video .content {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 140px 80px 80px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .hero-video .text-content h1 {
+      font-size: 80px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+    
+    .hero-video .text-content .highlight {
+      color: #ff3b30;
+    }
+    
+    .hero-video .text-content p {
+      font-size: 20px;
+      line-height: 1.5;
+      color: #d1d1d6;
+      margin-bottom: 40px;
+      max-width: 520px;
+      font-weight: 500;
+    }
+    
+    .hero-video .cta-buttons {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    
+    .hero-video .btn-primary {
+      padding: 20px 40px;
+      background: #ff3b30;
+      color: #fff;
+      border: none;
+      border-radius: 0;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 12px 48px rgba(255, 59, 48, 0.4);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .hero-video .btn-primary:hover {
+      background: #d62518;
+      box-shadow: 0 16px 64px rgba(255, 59, 48, 0.6);
+      transform: scale(1.02);
+    }
+    
+    .hero-video .btn-secondary {
+      padding: 20px 40px;
+      background: transparent;
+      color: #fff;
+      border: 3px solid #fff;
+      border-radius: 0;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    .hero-video .btn-secondary:hover {
+      background: #fff;
+      color: #0a0a0a;
+    }
+    
+    .hero-video .trust-badge {
+      margin-top: 32px;
+      font-size: 14px;
+      color: #6e6e73;
+      font-weight: 600;
+    }
+    
+    .hero-video .visual {
+      position: relative;
+      height: 600px;
+      border-radius: 0;
+      overflow: hidden;
+      background: #1c1c1e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.8);
+    }
+    
+    .hero-video .play-button {
+      width: 100px;
+      height: 100px;
+      background: #ff3b30;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 12px 48px rgba(255, 59, 48, 0.6);
+    }
+    
+    .hero-video .play-button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 16px 64px rgba(255, 59, 48, 0.8);
+    }
+    
+    .hero-video .play-icon {
+      width: 0;
+      height: 0;
+      border-left: 30px solid #fff;
+      border-top: 20px solid transparent;
+      border-bottom: 20px solid transparent;
+      margin-left: 8px;
+    }
+    
+    .hero-video .visual-placeholder {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      text-align: left;
+      color: #fff;
+    }
+    
+    .hero-video .visual-placeholder h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    
+    .hero-video .visual-placeholder p {
+      font-size: 14px;
+      opacity: 0.8;
+      color: #d1d1d6;
+    }
+    
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-human .content,
+      .hero-tech .content,
+      .hero-video .content {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 120px 48px 60px;
+      }
+      
+      .hero-human .text-content h1,
+      .hero-tech .text-content h1 {
+        font-size: 56px;
+      }
+      
+      .hero-video .text-content h1 {
+        font-size: 64px;
+      }
+      
+      .hero-human .nav,
+      .hero-tech .nav,
+      .hero-video .nav {
+        padding: 20px 48px;
+      }
+      
+      .direction-selector {
+        top: 10px;
+        right: 10px;
+        flex-direction: column;
+        gap: 5px;
+      }
+      
+      .direction-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .hero-human .text-content h1,
+      .hero-tech .text-content h1 {
+        font-size: 42px;
+      }
+      
+      .hero-video .text-content h1 {
+        font-size: 48px;
+      }
+      
+      .hero-human .text-content p,
+      .hero-tech .text-content p,
+      .hero-video .text-content p {
+        font-size: 16px;
+      }
+      
+      .cta-buttons {
+        flex-direction: column;
+        width: 100%;
+      }
+      
+      .btn-primary,
+      .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+      
+      .nav-links {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Direction Selector -->
+  <div class="direction-selector">
+    <button class="direction-btn active" onclick="showDirection('human')">A: Human</button>
+    <button class="direction-btn" onclick="showDirection('tech')">B: Tech/AI</button>
+    <button class="direction-btn" onclick="showDirection('video')">C: Video</button>
+  </div>
+
+  <!-- DIRECTION A: HUMAN-CENTRIC -->
+  <div class="hero-container hero-human active" id="hero-human">
+    <nav class="nav">
+      <div class="logo">DM4BIZ</div>
+      <div class="nav-links">
+        <a href="#" class="nav-link">Solutions</a>
+        <a href="#" class="nav-link">Platform</a>
+        <a href="#" class="nav-link">Resources</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-cta">Request Demo</a>
+      </div>
+    </nav>
+    
+    <div class="content">
+      <div class="text-content">
+        <h1>
+          Your <span class="highlight">video success</span>, simplified
+        </h1>
+        <p>
+          We're building the world's most complete and easy-to-use video marketing suite. 
+          Create, share, and monetize video with a strategic partner invested in your growth.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn-primary">Request a Demo</button>
+          <button class="btn-secondary">Watch Overview</button>
+        </div>
+        <div class="trust-badge">
+          ✓ No credit card required  •  Free 30-day trial  •  Talk to a real person
+        </div>
+      </div>
+      
+      <div class="visual">
+        <div class="visual-placeholder">
+          <h3>📸 Human-Centric Photography</h3>
+          <p>Real people using video in diverse business contexts<br>Authentic, warm, and approachable imagery</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIRECTION B: TECH/AI-DRIVEN -->
+  <div class="hero-container hero-tech" id="hero-tech">
+    <nav class="nav">
+      <div class="logo">DM<span>4BIZ</span></div>
+      <div class="nav-links">
+        <a href="#" class="nav-link">Solutions</a>
+        <a href="#" class="nav-link">Platform</a>
+        <a href="#" class="nav-link">Resources</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-cta">Request Demo</a>
+      </div>
+    </nav>
+    
+    <div class="content">
+      <div class="text-content">
+        <div class="subtitle">// Next-Gen Video Intelligence</div>
+        <h1>
+          Where video meets business intelligence
+        </h1>
+        <p>
+          Powered by AI. Driven by data. Built for performance. 
+          The most advanced video marketing platform delivering measurable outcomes through real audience signals.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn-primary">Get Started</button>
+          <button class="btn-secondary">See Demo</button>
+        </div>
+        <div class="trust-badge">
+          [ no_credit_card_required : true ] • [ free_trial : 30_days ]
+        </div>
+      </div>
+      
+      <div class="visual">
+        <div class="grid-pattern"></div>
+        <div class="visual-placeholder">
+          <h3>// Data Visualization</h3>
+          <p>Animated dashboards, algorithmic patterns<br>Interface mockups showcasing AI sophistication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIRECTION C: VIDEO-FIRST -->
+  <div class="hero-container hero-video" id="hero-video">
+    <nav class="nav">
+      <div class="logo">DAILYMOTION<span>4BIZ</span></div>
+      <div class="nav-links">
+        <a href="#" class="nav-link">SOLUTIONS</a>
+        <a href="#" class="nav-link">PLATFORM</a>
+        <a href="#" class="nav-link">RESOURCES</a>
+        <a href="#" class="nav-link">ABOUT</a>
+        <a href="#" class="nav-cta">REQUEST DEMO</a>
+      </div>
+    </nav>
+    
+    <div class="content">
+      <div class="text-content">
+        <h1>
+          THE COMPLETE<br>
+          <span class="highlight">VIDEO</span><br>
+          MARKETING SUITE
+        </h1>
+        <p>
+          Create cinematic experiences. Reach massive audiences. 
+          Drive real results. One powerful platform built for the future of video.
+        </p>
+        <div class="cta-buttons">
+          <button class="btn-primary">SEE IT IN ACTION</button>
+          <button class="btn-secondary">EXPLORE PLATFORM</button>
+        </div>
+        <div class="trust-badge">
+          NO CREDIT CARD  •  FREE TRIAL  •  SETUP IN MINUTES
+        </div>
+      </div>
+      
+      <div class="visual">
+        <div class="play-button">
+          <div class="play-icon"></div>
+        </div>
+        <div class="visual-placeholder">
+          <h3>FULL-SCREEN VIDEO BACKGROUND</h3>
+          <p>Cinematic 16:9 video loop • Professional broadcast quality</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showDirection(direction) {
+      // Hide all hero containers
+      document.querySelectorAll('.hero-container').forEach(container => {
+        container.classList.remove('active');
+      });
+      
+      // Remove active state from all buttons
+      document.querySelectorAll('.direction-btn').forEach(btn => {
+        btn.classList.remove('active');
+      });
+      
+      // Show selected hero container
+      document.getElementById(`hero-${direction}`).classList.add('active');
+      
+      // Add active state to clicked button
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
+
